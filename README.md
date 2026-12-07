@@ -65,7 +65,7 @@ Dependabot is also used to scan for vulnerabilities and updates.
 
 ## Deploy
 
-Pushing to GitHub is the only requirement to update the site. We have a GitHub action that publishes
+Pushing to GitHub is the only requirement to update the site. We have a GitHub Action that publishes
 the site when a commit is pushed to the `master` branch. It also takes care to update the Algolia
 search index.
 
@@ -74,3 +74,14 @@ To update the search index locally, the following example command can be used:
 ```bash
 $ bundle exec jekyll build && ghp-import -p -r origin -b gh-pages _site/ && ALGOLIA_API_KEY=$ALGOLIA_KEY bundle exec jekyll algolia
 ```
+
+## Sponsors
+
+<p align="center">
+    <a href="https://tupilabs.github.io/">
+        <img src="./assets/images/logos/tupilabs.png" alt="TupiLabs" width="50%" />
+    </a>
+</p>
+
+For commercial support, please get contact us via [@tupilabs](https://bsky.app/profile/tupilabs.com).
+
