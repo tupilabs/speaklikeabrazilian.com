@@ -3,6 +3,8 @@ layout: expression
 category: v
 title: "Vagabunda"
 permalink: "/v/vagabunda/"
+variations:
+  - Vagaba
 definitions:
   - definition: |
       A bad word similar to whore, slut. Now with a more pejorative meaning, but in some context
