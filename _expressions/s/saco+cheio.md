@@ -3,6 +3,8 @@ layout: expression
 category: s
 title: "Saco cheio"
 permalink: "/e/saco+cheio/"
+variations:
+  - Estar de saco cheio.
 definitions:
   - definition: |
       This is a very common expression that means bored, tired. The literal translation is something
