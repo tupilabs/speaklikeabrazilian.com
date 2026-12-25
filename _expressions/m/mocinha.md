@@ -10,7 +10,7 @@ definitions:
       When talking to little girls, sometimes this expression is used to tell the girl
       that she is not a girl any longer, but a bit older, though not a woman yet.
     example: |
-      - Mas como você cresceu Mariana! [Tá](/tá/) com quantos anos já?
+      - Mas como você cresceu Mariana! [Tá](/t/tá/) com quantos anos já?
       - 7 anos tia!
       - Mas já é uma **mocinha**!
     created: "2021-01-30T22:27:10"

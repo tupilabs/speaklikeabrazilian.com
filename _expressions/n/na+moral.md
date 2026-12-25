@@ -17,7 +17,7 @@ definitions:
       
       - Ow faz isso aí pra mim, **na moral**?
       
-      - **Na moral**, [tá](/tá/) chato isso. Para.
+      - **Na moral**, [tá](/t/tá/) chato isso. Para.
     created: "2021-01-30T23:17:00"
     author: "kinow"
 ---
