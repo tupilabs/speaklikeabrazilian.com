@@ -12,7 +12,7 @@ definitions:
       good. Can also be used as a greeting. This expression may sound outdated.
     example: |
       - Oi, tudo bom?
-      - **Chuchu beleza**, e você [truta](/u/truta/)?
+      - **Chuchu beleza**, e você [truta](/t/truta/)?
     created: "2021-11-28T19:26:11"
     author: "kinow"
 ---
