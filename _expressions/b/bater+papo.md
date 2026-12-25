@@ -28,7 +28,7 @@ definitions:
       - Eu já falei pro Senhor que horário de trabalho é pra trabalhar, e não pra ficar
         **batendo papo**.
       
-      - Ih, ontem eu fiquei até tarde no maior “papo” com o [boy](/u/boy/).
+      - Ih, ontem eu fiquei até tarde no maior “papo” com o [boy](/b/boy/).
       
       - João, precisamos conversar. Você pode passar aqui a noite pra gente **bater um papo**?
     created: "2025-04-09T18:21:50"
