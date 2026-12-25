@@ -20,19 +20,20 @@ a number), and the expression in the URL address bar.
 <script type="text/javascript">
 const queryString = window.location.search;
 const urlParams = new URLSearchParams(queryString);
-/**
- * @type {string}
- */
-const expression = urlParams.get('e');
-if (expression && expression.trim() !== '') {
-  let firstLetter = expression[0];
-  if (!isNaN(firstLetter)) {
-    firstLetter = '0'
-  }
-  const newUrl = `${window.location.protocol}//${window.location.host}/${firstLetter}/${expression}`;
-  console.log(`Redirect user to ${newUrl}`);
+(() => {
+  const params = new URLSearchParams(window.location.search);
+  const expression = params.get('e')?.trim().toLowerCase();
+
+  if (!expression) return;
+
+  const firstLetter = /^\d/.test(expression) ? '0' : expression[0];
+
+  const newUrl = `/${firstLetter}/${encodeURIComponent(expression)}`;
+
+  console.log(`Redirecting to ${newUrl}`);
+
   setTimeout(() => {
-    window.location = newUrl;
-  }, 2000);
-}
+    window.location.replace(newUrl);
+  }, 1000);
+})();
 </script>
