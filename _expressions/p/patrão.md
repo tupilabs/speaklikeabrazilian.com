@@ -2,7 +2,7 @@
 layout: expression
 category: p
 title: "Patrão"
-permalink: "/p/Patrão/"
+permalink: "/p/patrão/"
 definitions:
   - definition: |
       The translation for “patrão” is “boss”, but it is used too
