@@ -1,7 +1,7 @@
 ---
 layout: expression
 category: v
-title: "Vai que nessa"
+title: "Vai nessa"
 permalink: "/v/vai+nessa/"
 variations:
   - Vão nessa
